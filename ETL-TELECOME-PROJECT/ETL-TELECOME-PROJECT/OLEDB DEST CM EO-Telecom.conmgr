@@ -1,0 +1,12 @@
+﻿<?xml version="1.0"?>
+<DTS:ConnectionManager xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:ObjectName="MOHAMED-NASR.EO_Telecom_GrgEdu"
+  DTS:DTSID="{1778494D-340A-481C-BEB6-26AA46EE601A}"
+  DTS:CreationName="OLEDB">
+  <DTS:ObjectData>
+    <DTS:ConnectionManager
+      DTS:ConnectRetryCount="1"
+      DTS:ConnectRetryInterval="5"
+      DTS:ConnectionString="Data Source=MOHAMED-NASR;Initial Catalog=EO_Telecom_GrgEdu;Provider=SQLOLEDB.1;Integrated Security=SSPI;Application Name=SSIS-ETL-TELECOME-PROJECT-{1778494D-340A-481C-BEB6-26AA46EE601A}MOHAMED-NASR.EO_Telecom_GrgEdu;Auto Translate=False;" />
+  </DTS:ObjectData>
+</DTS:ConnectionManager>
